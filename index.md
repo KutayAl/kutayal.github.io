@@ -1,55 +1,59 @@
----
-title: YOUR NAME
----
-
-# Hi, I'm YOUR NAME 👋
-
-Computer Engineering student at **Bahçeşehir University**.
-This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
-
-**Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
-
-📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
 
 ---
+layout: default
+title: Kutay Altıner | C++ Portfolio
+---
 
-## 🧱 CMP2003 Labs
+# Kutay Altıner
 
-| Lab | Topic | What I built | Code |
-|:---:|-------|--------------|:----:|
-| 1 | Git Introduction | My first repository, commits and pushes | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab01-git-introduction) |
-| 2 | Functions & Arrays | C++ functions working on arrays | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab02-functions-arrays) |
-| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab03-complexity-analysis) |
-| 4 | Array List | A dynamic array list: insert, remove, search | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab04-array-list) |
-| 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab05-linked-list) |
-| 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
-| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab07-stacks-queues) |
-| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab08-searching-hashing) |
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab09-sorting) |
+## C++ Data Structures and Algorithms Portfolio
 
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
+Welcome to my GitHub portfolio!
+
+I am a university student interested in software development, programming, data structures, and algorithms.
+
+This portfolio showcases my practical work completed during the CMP2003 Data Structures course at Bahçeşehir University.
+
+## Technical Skills
+
+- C++ Programming
+- Data Structures
+- Algorithm Design
+- Searching and Sorting Algorithms
+- Recursion
+- Git and GitHub
+- Object-Oriented Programming
+
+## My Lab Assignments
+
+| Lab | Topic | What I Built | Source Code |
+|---|---|---|---|
+| Lab 04 | Array List | Implemented element removal, minimum and maximum operations using array-based lists. | [View](https://github.com/KutayAl/KutayAl.github.io/tree/main/labs/lab04-array-list) |
+| Lab 05 | Linked List | Worked on linked list structures and node operations. | [View](https://github.com/KutayAl/KutayAl.github.io/tree/main/labs/lab05-linked-list) |
+| Lab 06 | Array-Based Linked List and Recursion | Implemented linked list operations, recursive palindrome checking and reverse traversal. | [View](https://github.com/KutayAl/KutayAl.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
+| Lab 07 | Stacks and Queues | Worked on stack and queue data structures and their fundamental operations. | [View](https://github.com/KutayAl/KutayAl.github.io/tree/main/labs/lab07-stacks-queues) |
+| Lab 08 | Searching and Hashing | Implemented sequential, binary and interpolation search algorithms, as well as hash tables. | [View](https://github.com/KutayAl/KutayAl.github.io/tree/main/labs/lab08-searching-hashing) |
+| Lab 09 | Sorting | Implemented selection sort, insertion sort, merge sort and quicksort operations. | [View](https://github.com/KutayAl/KutayAl.github.io/tree/main/labs/lab09-sorting) |
+
+## My Favorite Lab
+
+My favorite lab is **Lab 09 - Sorting Algorithms**.
+
+In this assignment, I worked with different sorting algorithms, including Selection Sort, Insertion Sort, Merge Sort and Quick Sort.
+
+This lab helped me understand how different algorithms solve the same problem and how their approaches affect performance and efficiency.
+
+## What I Learned
+- Efficient data organization
+- Searching and sorting techniques
+- Debugging and testing C++ programs
+- Version control using Git and GitHub
+
+## Contact
+
+- [GitHub Profile](https://github.com/KutayAl)
 
 ---
 
-## 📈 Big-O cheat sheet (what I learned)
+© 2026 Kutay Altıner | CMP2003 Data Structures Portfolio
 
-| Structure / algorithm | Search | Insert | Delete |
-|---|:---:|:---:|:---:|
-| Array list | O(n) | O(n) | O(n) |
-| Linked list | O(n) | O(1) at the front | O(n) |
-| Stack / Queue | – | O(1) | O(1) |
-| Binary search (sorted array) | O(log n) | – | – |
-| Hash table | O(1) average | O(1) average | – |
-
-| Sort | Best | Worst |
-|---|:---:|:---:|
-| Selection sort | O(n²) | O(n²) |
-| Insertion sort | O(n) | O(n²) |
-| Merge sort | O(n log n) | O(n log n) |
-| Quick sort | O(n log n) | O(n²) |
-
----
-
-## 💡 My favorite lab
-
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
